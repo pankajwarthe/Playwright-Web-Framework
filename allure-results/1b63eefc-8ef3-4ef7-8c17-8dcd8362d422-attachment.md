@@ -1,0 +1,125 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - heading "Selenium Automation Testing" [level=1] [ref=e2]
+  - table [ref=e4]:
+    - rowgroup [ref=e5]:
+      - 'row "First Name : (max 30 characters a-z and A-Z)" [ref=e6]':
+        - cell "First Name :" [ref=e7]
+        - cell "(max 30 characters a-z and A-Z)" [ref=e8]:
+          - textbox [ref=e9]
+          - text: (max 30 characters a-z and A-Z)
+      - 'row "Last Name : (max 30 characters a-z and A-Z)" [ref=e10]':
+        - cell "Last Name :" [ref=e11]
+        - cell "(max 30 characters a-z and A-Z)" [ref=e12]:
+          - textbox [ref=e13]
+          - text: (max 30 characters a-z and A-Z)
+      - 'row "Date Of Birth : Day: Month: Year:" [ref=e14]':
+        - cell "Date Of Birth :" [ref=e15]
+        - 'cell "Day: Month: Year:" [ref=e16]':
+          - combobox [ref=e17]:
+            - option "Day:" [selected]
+            - option "1"
+            - option "2"
+            - option "3"
+            - option "4"
+            - option "5"
+            - option "6"
+            - option "7"
+            - option "8"
+            - option "9"
+            - option "10"
+            - option "11"
+            - option "12"
+            - option "13"
+            - option "14"
+            - option "15"
+            - option "16"
+            - option "17"
+            - option "18"
+            - option "19"
+            - option "20"
+            - option "21"
+            - option "22"
+            - option "23"
+            - option "24"
+            - option "25"
+            - option "26"
+            - option "27"
+            - option "28"
+            - option "29"
+            - option "30"
+            - option "31"
+          - combobox [ref=e18]:
+            - option "Month:" [selected]
+            - option "Jan"
+            - option "Feb"
+            - option "Mar"
+            - option "Apr"
+            - option "May"
+            - option "Jun"
+            - option "Jul"
+            - option "Aug"
+            - option "Sep"
+            - option "Oct"
+            - option "Nov"
+            - option "Dec"
+          - combobox [ref=e19]:
+            - option "Year:" [selected]
+            - option "2012"
+            - option "2011"
+            - option "2010"
+            - option "2009"
+            - option "2008"
+            - option "2007"
+            - option "2006"
+            - option "2005"
+            - option "2004"
+            - option "2003"
+            - option "2002"
+            - option "2001"
+            - option "2000"
+            - option "1999"
+            - option "1998"
+            - option "1997"
+            - option "1996"
+            - option "1995"
+            - option "1994"
+            - option "1993"
+            - option "1992"
+            - option "1991"
+            - option "1990"
+            - option "1989"
+            - option "1988"
+            - option "1987"
+            - option "1986"
+            - option "1985"
+            - option "1984"
+            - option "1983"
+            - option "1982"
+            - option "1981"
+            - option "1980"
+      - row "Email Id :" [ref=e20]:
+        - cell "Email Id :" [ref=e21]
+        - cell [ref=e22]:
+          - textbox [ref=e23]
+      - 'row "Mobile Number : (10 digit number)" [ref=e24]':
+        - cell "Mobile Number :" [ref=e25]
+        - cell "(10 digit number)" [ref=e26]:
+          - textbox [ref=e27]
+          - text: (10 digit number)
+      - 'row "Gender : Male Female" [ref=e28]':
+        - cell "Gender :" [ref=e29]
+        - cell "Male Female" [ref=e30]:
+          - text: Male
+          - radio [ref=e31]
+          - text: Female
+          - radio [ref=e32]
+      - row "BACK NEXT" [ref=e33]:
+        - cell "BACK NEXT" [ref=e34]:
+          - link "BACK" [ref=e35] [cursor=pointer]:
+            - /url: final.html
+          - link "NEXT" [ref=e36] [cursor=pointer]:
+            - /url: address.html
+```

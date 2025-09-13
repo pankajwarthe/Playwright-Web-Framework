@@ -1,0 +1,16 @@
+import { defineConfig } from '@playwright/test';
+
+export default defineConfig({
+  testDir: './tests',
+  timeout: 50 * 1000,
+  reporter: [
+    ['line'],
+    ['allure-playwright']
+  ],
+  use: {
+    baseURL: 'https://www.knowledgeware.in',
+    headless: false,
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
+  },
+});
